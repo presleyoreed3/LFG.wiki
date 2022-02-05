@@ -1,9 +1,9 @@
 # Members
 
-## Jerry Phan
+## [Jerry Phan](https://github.com/jerryphan1)
 
-## Presley Reed III
+## [Presley Reed III](https://github.com/presleyoreed3)
 
-## Chris Park
+## [Chris Park](https://github.com/cpark04)
 
-## Brian Ko
+## [Brian Ko](https://github.com/brianko90)
