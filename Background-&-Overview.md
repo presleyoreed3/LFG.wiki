@@ -1,1 +1,3 @@
-na
+# Background & Overview 
+
+LFG is an app focused on finding and assembling individuals to collaborate and play a variety of physical and virtual games. Be it Basketball, Soccer, or Baseball you can come together and build out a new team. Not only are you able to assemble for physical sports but if you prefer to play at home find groups of people to enjoy online and board games. There are no limits to the sports that you can play on LFG.
