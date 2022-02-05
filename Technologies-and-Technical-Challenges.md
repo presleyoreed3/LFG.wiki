@@ -1,4 +1,4 @@
-# Technologies and Technical Challenges 
+# Technologies
 
 * Frontend: React 
 
