@@ -1,10 +1,9 @@
-# Technologies
+# Technologies and Technical Challenges
 
-* Frontend: React 
+* Frontend: React-Redux
 
 * Backend: MongoDB / Express / Node.js
 
-* API: Google Calendar API
+* API: Google Calendar API, Google Map API
 
-# Technical Challenges
 
