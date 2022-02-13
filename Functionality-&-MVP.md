@@ -1,37 +1,36 @@
 ### 1. Calendar
 
-- Shows events on calendar
-- There may be an API / Library that we can use
+- Utilize FullCalendar.io to implement a visual aide to help user experience
+- Events will be clickable and will redirect to the event show listing
+- Events will render onto the calendar upon creation / update
 
 ### 2. Filtering
 
-- Sports / Esports / Board Games
-- Can have sub-categories (ex/ Sports - basketball, baseball ) (Esports - Overwatch, CS, LoL)
+- User can filter events by My Events, All Events, and followed Friend Events
+- Calendar will update in real-time and reflect filtered events
+- Friend list filtering will separate friend events by each friend
+
 
 ### 3. Listing / Posting 
 
 - Users can create a listing looking for people to join their event
-- User can join a listing to show that they are interested and will attend event
-- This will demonstrate CRUD
-- List will automatically close / when amount of people fills it up.
+- Users can join a listing to show that they are interested and that they will attend this event
+- Listing owner can update / delete event that they have created
+- Listing will reflect dynamically updates to remaining spots available
+- Listings will also be added to your event list upon creation or removed upon deletion
 
 ### 4. User Auth
 
 - Users can login / create accounts
 - Users can use a demo login to try the site
-- Users can't view even
-- CRUD
+- Users who are not logged in will be redirected when attempting to visit event listing details
 
-### 5. User
-
-- User’s show with a list of events (both attended as well as created)
-- Individual calendar with User’s events
-
-### 6. Comments  
+### 5. Comments  
 
 - Users can leave comments on the event page, asking questions regarding the event etc.
-- Edit/delete comments
+- Users can delete and update their own comments
 
-### 7. Subscribers / Friends
+### 6. Follows
 
 - Can follow a person to see their listings when they first appear or are created
+- Followed users will show up on current users event list when filtered by "Friend Events"
